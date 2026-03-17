@@ -1,0 +1,162 @@
+[
+  {
+    "doi": "10.1000/hydro-001",
+    "title": "Flood Risk Assessment in Urban Water Networks",
+    "authors": ["Wang, X.", "Li, Y."],
+    "year": 2023,
+    "abstract": "This study presents a comprehensive flood risk assessment framework for urban water distribution networks using hydraulic modeling and Monte Carlo simulation.",
+    "keywords": ["flood risk", "urban water", "hydraulic modeling", "Monte Carlo"]
+  },
+  {
+    "doi": "10.1000/hydro-002",
+    "title": "Machine Learning for Pipe Burst Detection in Water Distribution Systems",
+    "authors": ["Zhang, H.", "Chen, W.", "Liu, M."],
+    "year": 2023,
+    "abstract": "A novel machine learning approach for real-time pipe burst detection combining pressure sensors and flow measurements in water distribution systems.",
+    "keywords": ["machine learning", "pipe burst", "water distribution", "anomaly detection"]
+  },
+  {
+    "doi": "10.1000/hydro-003",
+    "title": "Optimal Operation of South-to-North Water Transfer Canal System",
+    "authors": ["Lei, X.", "Huang, Z."],
+    "year": 2022,
+    "abstract": "Research on optimal scheduling strategies for the South-to-North Water Transfer Project canal system based on model predictive control.",
+    "keywords": ["water transfer", "optimal operation", "canal system", "model predictive control"]
+  },
+  {
+    "doi": "10.1000/hydro-004",
+    "title": "Water Quality Monitoring Using IoT Sensor Networks",
+    "authors": ["Sun, J.", "Zhao, L.", "Wu, K."],
+    "year": 2024,
+    "abstract": "Design and deployment of IoT-based water quality monitoring networks for real-time assessment of drinking water safety in municipal systems.",
+    "keywords": ["water quality", "IoT", "sensor network", "monitoring"]
+  },
+  {
+    "doi": "10.1000/hydro-005",
+    "title": "Hydraulic Transient Analysis in Long-Distance Water Pipelines",
+    "authors": ["Yang, F.", "Ma, R."],
+    "year": 2021,
+    "abstract": "Numerical simulation of hydraulic transients including water hammer effects in long-distance water conveyance pipelines with surge tanks.",
+    "keywords": ["hydraulic transient", "water hammer", "pipeline", "surge tank"]
+  },
+  {
+    "doi": "10.1000/hydro-006",
+    "title": "Deep Reinforcement Learning for Water Network Control",
+    "authors": ["Wei, J.", "Huang, Z.", "Wang, X."],
+    "year": 2024,
+    "abstract": "Application of deep reinforcement learning algorithms for automated control of complex water distribution networks with multiple reservoirs.",
+    "keywords": ["reinforcement learning", "water network", "control", "deep learning"]
+  },
+  {
+    "doi": "10.1000/hydro-007",
+    "title": "Climate Change Impact on Regional Water Resources",
+    "authors": ["Li, M.", "Zhou, Q."],
+    "year": 2022,
+    "abstract": "Assessment of climate change impacts on water resource availability using downscaled GCM projections and hydrological modeling.",
+    "keywords": ["climate change", "water resources", "hydrological modeling", "GCM"]
+  },
+  {
+    "doi": "10.1000/hydro-008",
+    "title": "Pressure Management for Leakage Reduction in Water Networks",
+    "authors": ["Brown, A.", "Smith, J.", "Davis, R."],
+    "year": 2023,
+    "abstract": "Optimal pressure management strategies for reducing water leakage in aging distribution networks through valve control and district metering.",
+    "keywords": ["pressure management", "leakage", "water network", "valve control"]
+  },
+  {
+    "doi": "10.1000/hydro-009",
+    "title": "Digital Twin Technology for Water Infrastructure Management",
+    "authors": ["Chen, Y.", "Liu, H."],
+    "year": 2024,
+    "abstract": "Development of a digital twin platform for water infrastructure lifecycle management integrating SCADA data and hydraulic models.",
+    "keywords": ["digital twin", "water infrastructure", "SCADA", "lifecycle management"]
+  },
+  {
+    "doi": "10.1000/hydro-010",
+    "title": "Sediment Transport Modeling in Open Channel Flow",
+    "authors": ["Wang, Q.", "Zhang, T.", "Li, N."],
+    "year": 2021,
+    "abstract": "Two-dimensional numerical modeling of sediment transport processes in open channel flows with vegetation patches.",
+    "keywords": ["sediment transport", "open channel", "numerical modeling", "vegetation"]
+  },
+  {
+    "doi": "10.1000/hydro-011",
+    "title": "Graph Neural Networks for Water Demand Forecasting",
+    "authors": ["Shi, Y.", "Wei, J."],
+    "year": 2024,
+    "abstract": "Novel graph neural network architecture that captures spatial-temporal patterns in water distribution networks for demand forecasting.",
+    "keywords": ["graph neural network", "water demand", "forecasting", "spatial-temporal"]
+  },
+  {
+    "doi": "10.1000/hydro-012",
+    "title": "Ice Period Management in Northern Water Transfer Systems",
+    "authors": ["Shi, Y.", "Lei, X."],
+    "year": 2023,
+    "abstract": "Strategies for managing ice formation and ice jam prevention in northern sections of long-distance water transfer canals.",
+    "keywords": ["ice period", "water transfer", "ice management", "canal"]
+  },
+  {
+    "doi": "10.1000/hydro-013",
+    "title": "Multi-Objective Optimization of Water Allocation",
+    "authors": ["Huang, Z.", "Wang, X."],
+    "year": 2022,
+    "abstract": "Multi-objective evolutionary optimization framework for water allocation among competing users considering economic and environmental objectives.",
+    "keywords": ["multi-objective", "optimization", "water allocation", "evolutionary algorithm"]
+  },
+  {
+    "doi": "10.1000/hydro-014",
+    "title": "Real-Time Flood Forecasting Using LSTM Networks",
+    "authors": ["Zhang, W.", "Li, F.", "Chen, Y."],
+    "year": 2023,
+    "abstract": "Long short-term memory neural network for real-time flood forecasting with improved lead time and accuracy in mountainous catchments.",
+    "keywords": ["LSTM", "flood forecasting", "deep learning", "real-time"]
+  },
+  {
+    "doi": "10.1000/hydro-015",
+    "title": "Groundwater-Surface Water Interaction Modeling",
+    "authors": ["Liu, J.", "Xu, H."],
+    "year": 2022,
+    "abstract": "Coupled numerical modeling of groundwater and surface water interactions in alluvial plains using integrated hydrological models.",
+    "keywords": ["groundwater", "surface water", "coupled model", "hydrological"]
+  },
+  {
+    "doi": "10.1000/hydro-016",
+    "title": "Smart Water Meter Data Analytics for Consumption Pattern Recognition",
+    "authors": ["Park, S.", "Kim, D.", "Lee, J."],
+    "year": 2024,
+    "abstract": "Advanced analytics of smart water meter data for identifying consumption patterns and detecting anomalous usage in residential areas.",
+    "keywords": ["smart meter", "data analytics", "consumption pattern", "anomaly detection"]
+  },
+  {
+    "doi": "10.1000/hydro-017",
+    "title": "Dam Safety Monitoring with Distributed Fiber Optic Sensors",
+    "authors": ["Wang, L.", "Zhao, M."],
+    "year": 2023,
+    "abstract": "Application of distributed fiber optic sensing technology for continuous dam deformation and seepage monitoring.",
+    "keywords": ["dam safety", "fiber optic", "monitoring", "deformation"]
+  },
+  {
+    "doi": "10.1000/hydro-018",
+    "title": "Urban Stormwater Management Using Green Infrastructure",
+    "authors": ["Johnson, K.", "Williams, T.", "Garcia, M."],
+    "year": 2023,
+    "abstract": "Evaluation of green infrastructure effectiveness for urban stormwater runoff reduction including bioswales, rain gardens, and permeable pavements.",
+    "keywords": ["stormwater", "green infrastructure", "urban drainage", "runoff"]
+  },
+  {
+    "doi": "10.1000/hydro-019",
+    "title": "Bayesian Calibration of Hydrological Models",
+    "authors": ["Anderson, P.", "Taylor, M."],
+    "year": 2022,
+    "abstract": "Bayesian inference approach for calibrating complex hydrological models with quantified uncertainty using Markov Chain Monte Carlo methods.",
+    "keywords": ["Bayesian", "calibration", "hydrological model", "MCMC", "uncertainty"]
+  },
+  {
+    "doi": "10.1000/hydro-020",
+    "title": "Water-Energy Nexus in Pumping Station Operations",
+    "authors": ["Lei, X.", "Wei, J.", "Huang, Z."],
+    "year": 2024,
+    "abstract": "Optimization of pumping station operations to minimize energy consumption while maintaining water supply reliability in large-scale water networks.",
+    "keywords": ["water-energy nexus", "pumping station", "optimization", "energy efficiency"]
+  }
+]
